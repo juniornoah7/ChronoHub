@@ -7,6 +7,7 @@ import AlarmClockTool from './components/AlarmClock';
 import IntervalTimerTool from './components/IntervalTimer';
 import MetronomeTool from './components/Metronome';
 import ChessClockTool from './components/ChessClock';
+import FloatingBubbles from './components/FloatingBubbles'; // Import the new component
 import { getColorClasses } from './colorUtils';
 
 // --- Icon Components ---
@@ -52,7 +53,7 @@ interface HeaderProps {
     setActiveTool: (tool: ToolKey) => void;
 }
 
-const logoSrc = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgdmlld0JveD0iMCAwIDI0IDI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFkMSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0eWxlPSJzdG9wLWNvbG9yOnJnYigzNCwyMTEsMjM4KTtzdG9wLW9wYWNpdHk6MSIgLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdHlsZT0ic3RvcC1jb2xvcjpyZ2IoOTYsMTY1LDI1MCk7c3RvcC1vcGFjaXR5OjEiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgZmlsbD0idXJsKCNncmFkMSkiLz4KICA8cG9seWxpbmUgcG9pbnRzPSIxMiA2IDEyIDEyIDE2IDE0IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=`;
+const logoSrc = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgdmlld0JveD0iMCAwIDI0IDI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9wYXRoIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ3JhZDEiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdHlsZT0ic3RvcC1jb2xvcjpyZ2IoMzQsMjExLDIzOCk7c3RvcC1vcGFjaXR5OjEiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3R5bGU9InN0b3AtY29sb3I6cmdiKDk2LDE2NSwyNTApO3N0b3Atb3BhY2l0eToxIiAvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiIGZpbGw9InVybCgjZ3JhZDEpIi8+CiAgPHBvbHlsaW5lIHBvaW50cz0iMTIgNiAxMiAxMiAxNiAxNCIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K`;
 
 const Header: React.FC<HeaderProps> = ({ activeTool, setActiveTool }) => {
     const activeColor = TOOLS.find(t => t.key === activeTool)?.color || 'cyan';
@@ -155,7 +156,8 @@ const App: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen grid grid-rows-[auto_1fr_auto] text-slate-800 dark:text-gray-200 antialiased bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-200 to-slate-100 dark:from-gray-900 dark:to-black">
+    <div className="min-h-screen relative grid grid-rows-[auto_1fr_auto] text-slate-800 dark:text-gray-200 antialiased bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-200 to-slate-100 dark:from-gray-900 dark:to-black">
+      <FloatingBubbles /> {/* Add the FloatingBubbles component here */}
       <Header activeTool={activeTool} setActiveTool={setActiveTool} />
       <main className={`flex justify-center w-full p-4 sm:p-6 md:p-8 ${activeTool === 'chess' ? '' : 'items-center'}`}>
         {renderTool()}
