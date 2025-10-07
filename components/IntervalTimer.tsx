@@ -187,7 +187,7 @@ const IntervalTimerTool: React.FC<{ color: string }> = ({ color }) => {
                             <p className="text-slate-500 dark:text-gray-400">Round {currentRound} / {rounds}</p>
                         </div>
 
-                        <div className="font-orbitron text-7xl sm:text-8xl md:text-9xl font-bold text-slate-900 dark:text-gray-100 tracking-tighter mb-6 w-full text-center">
+                        <div className="text-7xl sm:text-8xl md:text-9xl font-bold text-slate-900 dark:text-gray-100 tracking-tighter mb-6 w-full text-center">
                             {formatTime(timeLeft)}
                         </div>
 

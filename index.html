@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Chrono Hub - Online Timer Tools</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
     <script>
       // This is the configuration for Tailwind CSS.
       // By setting darkMode to 'class', we tell Tailwind to apply dark mode styles
@@ -16,7 +15,7 @@
         theme: {
           extend: {
             fontFamily: {
-              orbitron: ['Orbitron', 'sans-serif'],
+              // Removed Orbitron font configuration
             },
           },
         },
@@ -46,7 +45,7 @@
         background: #94a3b8; /* slate-400 */
         border-radius: 4px;
       }
-      .dark ::-webkit-scrollbar-thumb {
+      .dark ::::-webkit-scrollbar-thumb {
         background: #374151; /* gray-700 */
       }
       ::-webkit-scrollbar-thumb:hover {

@@ -181,7 +181,7 @@ const AlarmClockTool: React.FC<{ color: string }> = ({ color }) => {
         return (
              <div className="flex flex-col items-center p-8 sm:p-12 bg-white/50 dark:bg-gray-900/50 backdrop-blur-xl rounded-2xl shadow-2xl w-full max-w-2xl border border-slate-900/10 dark:border-gray-700 transition-colors duration-300">
                 <h2 className={`text-4xl font-bold animate-pulse ${colorClasses.text} mb-4`}>{ringingAlarm.label}</h2>
-                <div className="font-orbitron text-6xl text-slate-900 dark:text-gray-100 mb-8">
+                <div className="text-6xl text-slate-900 dark:text-gray-100 mb-8">
                     {formatTimeForDisplay(ringingAlarm.time)}
                 </div>
                 <button 
@@ -202,7 +202,7 @@ const AlarmClockTool: React.FC<{ color: string }> = ({ color }) => {
                         type="time" 
                         value={inputTime}
                         onChange={e => setInputTime(e.target.value)}
-                        className={`bg-slate-100 dark:bg-gray-800/50 text-slate-900 dark:text-gray-100 text-5xl font-orbitron p-4 rounded-lg w-full text-center outline-none focus:ring-2 ${colorClasses.ring}`}
+                        className={`bg-slate-100 dark:bg-gray-800/50 text-slate-900 dark:text-gray-100 text-5xl p-4 rounded-lg w-full text-center outline-none focus:ring-2 ${colorClasses.ring}`}
                         required
                     />
                     <input 
@@ -266,7 +266,7 @@ const AlarmClockTool: React.FC<{ color: string }> = ({ color }) => {
                         {alarms.map(alarm => (
                             <li key={alarm.id} className="flex items-center justify-between bg-slate-100 dark:bg-gray-800/50 rounded-lg p-4">
                                 <div className="flex-1 min-w-0">
-                                    <p className="text-4xl font-orbitron text-slate-900 dark:text-gray-100">{formatTimeForDisplay(alarm.time)}</p>
+                                    <p className="text-4xl text-slate-900 dark:text-gray-100">{formatTimeForDisplay(alarm.time)}</p>
                                     <p className="text-slate-600 dark:text-gray-400 truncate">{alarm.label} - {getSoundName(alarm.sound)}</p>
                                 </div>
                                 <div className="flex items-center gap-4">

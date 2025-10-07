@@ -120,7 +120,7 @@ const MetronomeTool: React.FC<{ color: string }> = ({ color }) => {
         <div className={`flex flex-col items-center p-6 sm:p-8 bg-white/50 dark:bg-gray-900/50 backdrop-blur-xl rounded-2xl shadow-2xl w-full max-w-2xl border border-slate-900/10 dark:border-gray-700 transition-shadow duration-100 ${visualBeatClass} transition-colors duration-300`}>
             <h2 className={`text-3xl font-semibold ${colorClasses.text} mb-4 tracking-wider`}>Metronome</h2>
             
-            <div className="font-orbitron text-7xl sm:text-8xl md:text-9xl font-bold text-slate-900 dark:text-gray-100 tracking-tighter mb-6 w-full text-center">
+            <div className="text-7xl sm:text-8xl md:text-9xl font-bold text-slate-900 dark:text-gray-100 tracking-tighter mb-6 w-full text-center">
                 {bpm}
             </div>
 
