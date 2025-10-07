@@ -109,7 +109,7 @@ const CountdownTool: React.FC<{color: string}> = ({ color }) => {
                         style={{ transition: 'stroke-dashoffset 0.3s' }}
                     />
                 </svg>
-                <div className="absolute inset-0 flex items-center justify-center text-6xl sm:text-7xl font-bold text-slate-900 dark:text-gray-100 tracking-tighter">
+                <div className="absolute inset-0 flex items-center justify-center text-6xl sm:text-7xl font-bold text-slate-900 dark:text-gray-100 tracking-tighter leading-none">
                     {formatTime(timeLeft)}
                 </div>
             </div>
