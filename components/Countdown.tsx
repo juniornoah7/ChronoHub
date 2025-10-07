@@ -109,13 +109,13 @@ const CountdownTool: React.FC<{color: string}> = ({ color }) => {
                         style={{ transition: 'stroke-dashoffset 0.3s' }}
                     />
                 </svg>
-                <div className="absolute inset-0 flex items-center justify-center font-mono text-5xl font-bold text-slate-900 dark:text-gray-100 tracking-tighter">
+                <div className="absolute inset-0 flex items-center justify-center font-orbitron text-5xl font-bold text-slate-900 dark:text-gray-100 tracking-tighter">
                     {formatTime(timeLeft)}
                 </div>
             </div>
 
             {!isRunning && timeLeft === duration ? (
-                 <div className="flex items-center justify-center gap-2 mb-6 font-mono text-4xl text-slate-700 dark:text-gray-400">
+                 <div className="flex items-center justify-center gap-2 mb-6 font-orbitron text-4xl text-slate-700 dark:text-gray-400">
                     <input type="text" value={inputHours} onChange={e => handleInputChange(setInputHours, e.target.value, 99)} className={`w-16 bg-transparent text-center outline-none ${colorClasses.ring} rounded-md`} onBlur={e => setInputHours(e.target.value.padStart(2, '0'))} />:
                     <input type="text" value={inputMinutes} onChange={e => handleInputChange(setInputMinutes, e.target.value, 59)} className={`w-16 bg-transparent text-center outline-none ${colorClasses.ring} rounded-md`} onBlur={e => setInputMinutes(e.target.value.padStart(2, '0'))} />:
                     <input type="text" value={inputSeconds} onChange={e => handleInputChange(setInputSeconds, e.target.value, 59)} className={`w-16 bg-transparent text-center outline-none ${colorClasses.ring} rounded-md`} onBlur={e => setInputSeconds(e.target.value.padStart(2, '0'))} />
