@@ -109,16 +109,16 @@ const CountdownTool: React.FC<{color: string}> = ({ color }) => {
                         style={{ transition: 'stroke-dashoffset 0.3s' }}
                     />
                 </svg>
-                <div className="absolute inset-0 flex items-center justify-center text-5xl font-bold text-slate-900 dark:text-gray-100 tracking-tighter">
+                <div className="absolute inset-0 flex items-center justify-center text-6xl sm:text-7xl font-bold text-slate-900 dark:text-gray-100 tracking-tighter">
                     {formatTime(timeLeft)}
                 </div>
             </div>
 
             {!isRunning && timeLeft === duration ? (
-                 <div className="flex items-center justify-center gap-2 mb-6 text-4xl text-slate-700 dark:text-gray-400">
-                    <input type="text" value={inputHours} onChange={e => handleInputChange(setInputHours, e.target.value, 99)} className={`w-16 bg-transparent text-center outline-none ${colorClasses.ring} rounded-md`} onBlur={e => setInputHours(e.target.value.padStart(2, '0'))} />:
-                    <input type="text" value={inputMinutes} onChange={e => handleInputChange(setInputMinutes, e.target.value, 59)} className={`w-16 bg-transparent text-center outline-none ${colorClasses.ring} rounded-md`} onBlur={e => setInputMinutes(e.target.value.padStart(2, '0'))} />:
-                    <input type="text" value={inputSeconds} onChange={e => handleInputChange(setInputSeconds, e.target.value, 59)} className={`w-16 bg-transparent text-center outline-none ${colorClasses.ring} rounded-md`} onBlur={e => setInputSeconds(e.target.value.padStart(2, '0'))} />
+                 <div className="flex items-center justify-center gap-2 mb-6 text-5xl sm:text-6xl text-slate-700 dark:text-gray-400">
+                    <input type="text" value={inputHours} onChange={e => handleInputChange(setInputHours, e.target.value, 99)} className={`w-20 bg-transparent text-center outline-none ${colorClasses.ring} rounded-md`} onBlur={e => setInputHours(e.target.value.padStart(2, '0'))} />:
+                    <input type="text" value={inputMinutes} onChange={e => handleInputChange(setInputMinutes, e.target.value, 59)} className={`w-20 bg-transparent text-center outline-none ${colorClasses.ring} rounded-md`} onBlur={e => setInputMinutes(e.target.value.padStart(2, '0'))} />:
+                    <input type="text" value={inputSeconds} onChange={e => handleInputChange(setInputSeconds, e.target.value, 59)} className={`w-20 bg-transparent text-center outline-none ${colorClasses.ring} rounded-md`} onBlur={e => setInputSeconds(e.target.value.padStart(2, '0'))} />
                 </div>
             ) : <div className="h-[60px] mb-6"></div>}
 

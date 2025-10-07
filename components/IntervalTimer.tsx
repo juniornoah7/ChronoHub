@@ -239,23 +239,23 @@ const IntervalTimerTool: React.FC<{ color: string }> = ({ color }) => {
                                 value={interval.name}
                                 onChange={(e) => handleIntervalNameChange(interval.id, e.target.value)}
                                 placeholder="Interval Name"
-                                className={`flex-grow bg-transparent text-slate-900 dark:text-gray-100 text-lg p-1 rounded outline-none focus:ring-1 ${colorClasses.ring}`}
+                                className={`flex-grow bg-transparent text-slate-900 dark:text-gray-100 text-xl p-1 rounded outline-none focus:ring-1 ${colorClasses.ring}`}
                             />
                              <input
                                 type="number"
                                 min="0"
                                 value={minutes}
                                 onChange={(e) => handleDurationChange(interval.id, 'minutes', e.target.value)}
-                                className={`w-16 bg-transparent text-slate-900 dark:text-gray-100 text-lg p-1 rounded text-center outline-none focus:ring-1 ${colorClasses.ring}`}
+                                className={`w-20 bg-transparent text-slate-900 dark:text-gray-100 text-xl p-1 rounded text-center outline-none focus:ring-1 ${colorClasses.ring}`}
                              />
-                            <span className="text-slate-500 dark:text-gray-500">:</span>
+                            <span className="text-slate-500 dark:text-gray-500 text-xl">:</span>
                              <input
                                 type="number"
                                 min="0"
                                 max="59"
                                 value={seconds}
                                 onChange={(e) => handleDurationChange(interval.id, 'seconds', e.target.value)}
-                                className={`w-16 bg-transparent text-slate-900 dark:text-gray-100 text-lg p-1 rounded text-center outline-none focus:ring-1 ${colorClasses.ring}`}
+                                className={`w-20 bg-transparent text-slate-900 dark:text-gray-100 text-xl p-1 rounded text-center outline-none focus:ring-1 ${colorClasses.ring}`}
                              />
                             <button onClick={() => handleRemoveInterval(interval.id)} className="text-slate-500 hover:text-rose-600 dark:text-gray-500 dark:hover:text-rose-500 p-2 rounded-full" aria-label="Remove Interval">
                                 <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" /></svg>

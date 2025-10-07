@@ -55,7 +55,7 @@ const StopwatchTool: React.FC<{color: string}> = ({ color }) => {
         <div className="flex flex-col items-center p-6 sm:p-8 bg-white/50 dark:bg-gray-900/50 backdrop-blur-xl rounded-2xl shadow-2xl w-full max-w-2xl border border-slate-900/10 dark:border-gray-700 transition-colors duration-300">
             <h2 className={`text-3xl font-semibold ${colorClasses.text} mb-4 tracking-wider`}>Stopwatch</h2>
             
-            <div className="text-7xl sm:text-8xl md:text-9xl font-bold text-slate-900 dark:text-gray-100 tracking-tighter mb-6 w-full text-center">
+            <div className="text-8xl sm:text-9xl md:text-10xl font-bold text-slate-900 dark:text-gray-100 tracking-tighter mb-6 w-full text-center">
                 {formatTime(time)}
             </div>
 
@@ -88,7 +88,7 @@ const StopwatchTool: React.FC<{color: string}> = ({ color }) => {
                             const previousLap = index > 0 ? laps[index - 1] : 0;
                             const lapDuration = lapTime - previousLap;
                             return (
-                                <li key={index} className="flex justify-between items-center bg-slate-100/50 dark:bg-gray-800/50 rounded-md px-4 py-2 text-lg">
+                                <li key={index} className="flex justify-between items-center bg-slate-100/50 dark:bg-gray-800/50 rounded-md px-4 py-2 text-xl">
                                     <span className="text-slate-500 dark:text-gray-500">Lap {index + 1}</span>
                                     <span className={`${colorClasses.text} font-semibold`}>{formatTime(lapDuration)}</span>
                                     <span className="text-slate-800 dark:text-gray-200">{formatTime(lapTime)}</span>

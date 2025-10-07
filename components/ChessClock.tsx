@@ -107,10 +107,10 @@ const ChessClockTool: React.FC<{ color: string }> = ({ color }) => {
         return (
             <div className="flex flex-col items-center p-6 sm:p-8 bg-white/50 dark:bg-gray-900/50 backdrop-blur-xl rounded-2xl shadow-2xl w-full max-w-2xl border border-slate-900/10 dark:border-gray-700 transition-colors duration-300">
                 <h2 className={`text-3xl font-semibold ${colorClasses.text} mb-6 tracking-wider`}>Chess Clock Setup</h2>
-                <div className="flex items-center justify-center gap-2 mb-8 text-4xl text-slate-700 dark:text-gray-300">
-                    <input type="number" min="0" value={initialMinutes} onChange={e => setInitialMinutes(e.target.value)} className={`w-20 bg-slate-100 dark:bg-gray-800/50 text-center outline-none ${colorClasses.ring} rounded-md p-2`} />
-                    <span className="text-3xl">:</span>
-                    <input type="number" min="0" max="59" value={initialSeconds} onChange={e => setInitialSeconds(e.target.value)} className={`w-20 bg-slate-100 dark:bg-gray-800/50 text-center outline-none ${colorClasses.ring} rounded-md p-2`} />
+                <div className="flex items-center justify-center gap-2 mb-8 text-5xl sm:text-6xl text-slate-700 dark:text-gray-300">
+                    <input type="number" min="0" value={initialMinutes} onChange={e => setInitialMinutes(e.target.value)} className={`w-24 bg-slate-100 dark:bg-gray-800/50 text-center outline-none ${colorClasses.ring} rounded-md p-2`} />
+                    <span className="text-4xl">:</span>
+                    <input type="number" min="0" max="59" value={initialSeconds} onChange={e => setInitialSeconds(e.target.value)} className={`w-24 bg-slate-100 dark:bg-gray-800/50 text-center outline-none ${colorClasses.ring} rounded-md p-2`} />
                 </div>
                 <button onClick={handleStartGame} className={`px-10 py-4 text-xl font-semibold rounded-lg transition-all duration-200 transform-gpu hover:scale-105 ${colorClasses.bg} ${colorClasses.hoverBg} ${colorClasses.shadow} text-white`}>
                     Start Game
@@ -130,7 +130,7 @@ const ChessClockTool: React.FC<{ color: string }> = ({ color }) => {
                 >
                     {winner === 1 && <div className="text-5xl font-bold">Winner</div>}
                     {winner === 2 && <div className="text-5xl font-bold">Time's Up!</div>}
-                    <div className="font-bold text-8xl sm:text-9xl">{formatTime(player2Time)}</div>
+                    <div className="font-bold text-9xl sm:text-10xl">{formatTime(player2Time)}</div>
                 </button>
                 {/* Player 1 */}
                  <button 
@@ -140,7 +140,7 @@ const ChessClockTool: React.FC<{ color: string }> = ({ color }) => {
                 >
                      {winner === 2 && <div className="text-5xl font-bold">Winner</div>}
                      {winner === 1 && <div className="text-5xl font-bold">Time's Up!</div>}
-                    <div className="font-bold text-8xl sm:text-9xl">{formatTime(player1Time)}</div>
+                    <div className="font-bold text-9xl sm:text-10xl">{formatTime(player1Time)}</div>
                 </button>
             </div>
             <div className="flex justify-center items-center gap-4 py-4">
